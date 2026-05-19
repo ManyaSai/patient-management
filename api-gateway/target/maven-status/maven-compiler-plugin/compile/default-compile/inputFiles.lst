@@ -1,0 +1,3 @@
+/Users/manya/Java_projectss/patient-management/api-gateway/src/main/java/com/pm/apigateway/ApiGatewayApplication.java
+/Users/manya/Java_projectss/patient-management/api-gateway/src/main/java/com/pm/apigateway/exception/JwtValidationException.java
+/Users/manya/Java_projectss/patient-management/api-gateway/src/main/java/com/pm/apigateway/filter/JwtValidationGatewayFilterFactory.java

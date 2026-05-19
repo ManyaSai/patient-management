@@ -1,0 +1,10 @@
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/AuthServiceApplication.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/config/SecurityConfig.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/controller/AuthController.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/dto/LoginRequestDto.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/dto/LoginResponseDto.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/model/User.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/repository/UserRepository.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/service/AuthService.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/service/UserService.java
+/Users/manya/Java_projectss/patient-management/auth-service/src/main/java/com/pm/authservice/util/JwtUtil.java

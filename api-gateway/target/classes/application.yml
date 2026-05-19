@@ -1,0 +1,40 @@
+server:
+  port: 4005
+
+auth:
+  service:
+    url: http://auth-service:4006
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        # Route for /api/patients/** to patient-service
+        - id: patient-service-route
+          uri: http://patient-service:4001
+          predicates:
+            - Path=/api/patients/**
+          filters:
+            - StripPrefix=1
+            - JwtValidation
+
+#   Route for /api/docs/patients to patient-service /v3/api-docs
+        - id: api-docs-patient-route
+          uri: http://patient-service:4001
+          predicates:
+            - Path=/api-docs/patients
+          filters:
+            - RewritePath=/api-docs/patients,/v3/api-docs
+#   dont give spaces in path, filters
+        - id: auth-service-route
+          uri: http://auth-service:4006
+          predicates:
+            - Path=/api/auth/**
+          filters:
+            - StripPrefix=1
+
+springdoc:
+  swagger-ui:
+    urls:
+      - name: patient-service
+        url: /api-docs/patients
